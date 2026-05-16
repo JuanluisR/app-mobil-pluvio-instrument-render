@@ -1,0 +1,21 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(Get-ChildItem -Path \"c:\\\\Users\\\\Usuario\\\\Documents\\\\prooyectos\\\\NewDataa\\\\pluvio\" -Recurse -Force)",
+      "Bash(Select-Object FullName)",
+      "Bash(Sort-Object FullName)",
+      "Bash(Move-Item -Path \"c:\\\\Users\\\\Usuario\\\\Documents\\\\prooyectos\\\\NewDataa\\\\pluvio\\\\frontend\" -Destination \"c:\\\\Users\\\\Usuario\\\\Documents\\\\prooyectos\\\\NewDataa\\\\frontend-Instrumentos\")",
+      "PowerShell(robocopy \"c:\\\\Users\\\\Usuario\\\\Documents\\\\prooyectos\\\\NewDataa\\\\pluvio\" \"c:\\\\Users\\\\Usuario\\\\Documents\\\\prooyectos\\\\NewDataa\\\\pluvio-render\" /E /XD target .git /NFL /NDL /NJH /NJS)",
+      "Bash(Get-ChildItem -Path \"c:\\\\Users\\\\Usuario\\\\Documents\\\\prooyectos\\\\NewDataa\\\\pluvio-render\" -Recurse -Force)",
+      "Bash(Select-Object FullName, PSIsContainer)",
+      "Bash(ConvertTo-Json)",
+      "Bash(Out-String)",
+      "Bash(Get-ChildItem -Path \"c:\\\\Users\\\\Usuario\\\\Documents\\\\prooyectos\\\\NewDataa\\\\pluvio-render\" -Force)",
+      "Bash(xargs grep -l \"Environment\\\\|@ConfigurationProperties\")"
+    ],
+    "additionalDirectories": [
+      "c:\\Users\\Usuario\\Documents\\prooyectos\\NewDataa\\pluvio\\frontend",
+      "c:\\Users\\Usuario\\Documents\\prooyectos\\NewDataa\\frontend-Instrumentos\\src"
+    ]
+  }
+}
